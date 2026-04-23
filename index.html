@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Belajar Web3 dan Blockchain dari nol. Modul pembelajaran lengkap untuk pemula — dari dasar hingga membuat smart contract dan dApp sendiri. Harga terjangkau, akses selamanya." />
+  <meta name="keywords" content="belajar web3, modul blockchain, belajar blockchain pemula, smart contract, solidity, dapp, kursus web3 indonesia" />
+  <meta name="author" content="Patraaw ID — Akademi Web3" />
+  <meta property="og:title" content="Belajar Web3 dari Nol | Modul Blockchain Lengkap — Patraaw ID" />
+  <meta property="og:description" content="Panduan praktis belajar Web3 untuk pemula. Mulai dari dasar blockchain hingga deploy smart contract sendiri." />
+  <meta property="og:type" content="website" />
+  <title>Belajar Web3 dari Nol | Modul Blockchain Lengkap — Patraaw ID</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="patraaw/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="patraaw/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="patraaw/favicon-16x16.png">
+  <link rel="manifest" href="patraaw/site.webmanifest">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navigasi Utama">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Patraaw ID Homepage">
+        <span class="logo-icon"><i class="fa-solid fa-cube" aria-hidden="true"></i></span>
+        <span>Patraaw <span class="accent">ID</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li><a href="#problem" class="nav-link">Masalah</a></li>
+        <li><a href="#solution" class="nav-link">Solusi</a></li>
+        <li><a href="#curriculum" class="nav-link">Kurikulum</a></li>
+        <li><a href="#pricing" class="nav-link">Harga</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#pricing" class="nav-cta-btn">Mulai Sekarang</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero" aria-label="Hero Section">
+    <div class="hero-bg" role="img" aria-label="Ilustrasi seseorang menguasai teknologi Web3 dan Blockchain di era digital"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-particles" aria-hidden="true" id="particles"></div>
+    <div class="container hero-content">
+      <div class="hero-badge" data-aos="fade-up" data-aos-duration="600">
+        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+        <span>Modul Pembelajaran Lengkap &amp; Terstruktur</span>
+      </div>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+        Belajar Web3 dari Nol<br />
+        <span class="gradient-text">Bangun Smart Contract</span><br />
+        &amp; dApp Pertamamu
+      </h1>
+      <p class="hero-sub" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+        Panduan praktis untuk pemula tanpa bingung mulai dari mana. Dari teori dasar blockchain hingga deploy project nyata<br class="hide-mobile" />
+         semua ada di sini.
+      </p>
+      <div class="hero-stats" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300" aria-label="Statistik modul">
+        <div class="stat">
+          <span class="stat-num">40+</span>
+          <span class="stat-label">Modul</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Akses</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">125+</span>
+          <span class="stat-label">Materi</span>
+        </div>
+      </div>
+      <div class="hero-actions" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+        <a href="#pricing" class="btn btn-primary glow-on-hover">
+          <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+          Mulai Sekarang
+        </a>
+        <a href="#curriculum" class="btn btn-ghost">
+          <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+          Lihat Kurikulum
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEM SECTION ===== -->
+  <section class="section problem-section" id="problem" aria-labelledby="problem-heading">
+    <div class="container">
+      <div class="section-label" data-aos="fade-up">
+        <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Apakah kamu merasakannya?
+      </div>
+      <h2 class="section-title" id="problem-heading" data-aos="fade-up" data-aos-delay="100">
+        Banyak orang ingin belajar Web3,<br /><span class="gradient-text">tapi tidak tahu harus mulai dari mana</span>
+      </h2>
+      <p class="section-sub" data-aos="fade-up" data-aos-delay="200">Masalah-masalah ini yang sering dihadapi oleh para pemula:</p>
+      <div class="problems-grid" role="list">
+        <article class="problem-card" data-aos="fade-up" data-aos-delay="100" role="listitem">
+          <div class="problem-icon" aria-hidden="true">
+            <i class="fa-solid fa-circle-question"></i>
+          </div>
+          <h3>Bingung Mulai dari Mana</h3>
+          <p>Terlalu banyak istilah asing seperti blockchain, DeFi, NFT, smart contract dan kamu tidak tahu mana yang harus dipelajari duluan.</p>
+        </article>
+
+        <article class="problem-card" data-aos="fade-up" data-aos-delay="200" role="listitem">
+          <div class="problem-icon" aria-hidden="true">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <h3>Materi Terlalu Teknis</h3>
+          <p>Tutorial yang ada kebanyakan ditujukan untuk developer berpengalaman. Bahasa yang digunakan terlalu rumit dan membingungkan pemula.</p>
+        </article>
+
+        <article class="problem-card" data-aos="fade-up" data-aos-delay="300" role="listitem">
+          <div class="problem-icon" aria-hidden="true">
+            <i class="fa-solid fa-map"></i>
+          </div>
+          <h3>Tidak Ada Urutan Belajar Jelas</h3>
+          <p>Sumber belajar berserakan di mana-mana tapi tidak ada roadmap yang jelas dan terstruktur dari nol sampai bisa membuat project.</p>
+        </article>
+
+        <article class="problem-card" data-aos="fade-up" data-aos-delay="400" role="listitem">
+          <div class="problem-icon" aria-hidden="true">
+            <i class="fa-solid fa-clock"></i>
+          </div>
+          <h3>Waktu Terbuang Percuma</h3>
+          <p>Sudah belajar berminggu-minggu tapi tidak ada hasil nyata karena tidak ada panduan praktek yang bisa langsung diaplikasikan.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOLUTION SECTION ===== -->
+  <section class="section solution-section" id="solution" aria-labelledby="solution-heading">
+    <div class="container">
+      <div class="section-label accent-green" data-aos="fade-up">
+        <i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Solusinya ada di sini
+      </div>
+      <h2 class="section-title" id="solution-heading" data-aos="fade-up" data-aos-delay="100">
+        Modul yang dirancang khusus<br /><span class="gradient-text">agar pemula pun bisa paham</span>
+      </h2>
+      <div class="solution-grid">
+        <div class="solution-visual" data-aos="fade-right" data-aos-duration="800" aria-hidden="true">
+          <div class="solution-mockup">
+            <div class="mockup-bar"><span></span><span></span><span></span></div>
+            <div class="mockup-content">
+              <div class="mockup-module active">
+                <span class="mod-num">01</span>
+                <span>Crypto &amp; Blockchain Basic</span>
+                <i class="fa-solid fa-check-circle"></i>
+              </div>
+              <div class="mockup-module">
+                <span class="mod-num">02</span>
+                <span>Smart Legal Contracts</span>
+                <i class="fa-solid fa-lock-open"></i>
+              </div>
+              <div class="mockup-module">
+                <span class="mod-num">03</span>
+                <span>BlockChain &amp; AI</span>
+                <i class="fa-regular fa-clock"></i>
+              </div>
+              <div class="mockup-module">
+                <span class="mod-num">04</span>
+                <span>Central Bank Digital Currency</span>
+                <i class="fa-regular fa-clock"></i>
+              </div>
+              <div class="mockup-progress">
+                <span>Progress kamu</span>
+                <div class="progress-bar"><div class="progress-fill" style="width:25%"></div></div>
+                <span>25%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="solution-points" data-aos="fade-left" data-aos-duration="800">
+          <div class="solution-item">
+            <div class="sol-icon" aria-hidden="true"><i class="fa-solid fa-stairs"></i></div>
+            <div>
+              <h3>Step-by-Step Terstruktur</h3>
+              <p>Materi disusun berurutan dari yang paling dasar, sehingga kamu tidak akan merasa tersesat atau kewalahan di tengah jalan.</p>
+            </div>
+          </div>
+          <div class="solution-item">
+            <div class="sol-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></div>
+            <div>
+              <h3>Fokus Praktek Langsung</h3>
+              <p>Setiap modul dilengkapi contoh nyata dan latihan hands-on. Kamu belajar sambil membangun, bukan sekadar membaca teori.</p>
+            </div>
+          </div>
+          <div class="solution-item">
+            <div class="sol-icon" aria-hidden="true"><i class="fa-solid fa-language"></i></div>
+            <div>
+              <h3>Bahasa Indonesia yang Mudah</h3>
+              <p>Semua materi dijelaskan dalam Bahasa Indonesia yang sederhana, tanpa jargon teknis yang membingungkan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BENEFIT SECTION ===== -->
+  <section class="section benefit-section" id="benefits" aria-labelledby="benefit-heading">
+    <div class="container">
+      <div class="section-label" data-aos="fade-up">
+        <i class="fa-solid fa-star" aria-hidden="true"></i> Yang akan kamu dapatkan
+      </div>
+      <h2 class="section-title" id="benefit-heading" data-aos="fade-up" data-aos-delay="100">
+        Setelah selesai, kamu akan <span class="gradient-text">bisa melakukan ini</span>
+      </h2>
+      <div class="benefits-grid" role="list">
+        <div class="benefit-item" data-aos="zoom-in" data-aos-delay="50" role="listitem">
+          <i class="fa-solid fa-file-contract benefit-icon" aria-hidden="true"></i>
+          <div>
+            <h3>Buat Smart Contract Sendiri</h3>
+            <p>Tulis dan deploy smart contract menggunakan Solidity ke jaringan blockchain sungguhan.</p>
+          </div>
+        </div>
+        <div class="benefit-item" data-aos="zoom-in" data-aos-delay="100" role="listitem">
+          <i class="fa-solid fa-folder-open benefit-icon" aria-hidden="true"></i>
+          <div>
+            <h3>Miliki Portfolio Web3</h3>
+            <p>Punya project nyata yang bisa ditampilkan di GitHub dan resume kamu sebagai bukti kompetensi.</p>
+          </div>
+        </div>
+        <div class="benefit-item" data-aos="zoom-in" data-aos-delay="150" role="listitem">
+          <i class="fa-solid fa-cubes benefit-icon" aria-hidden="true"></i>
+          <div>
+            <h3>Pahami Blockchain Secara Praktis</h3>
+            <p>Tidak sekadar tahu istilahnya kamu benar-benar mengerti cara kerja blockchain dari dalam.</p>
+          </div>
+        </div>
+        <div class="benefit-item" data-aos="zoom-in" data-aos-delay="200" role="listitem">
+          <i class="fa-solid fa-globe benefit-icon" aria-hidden="true"></i>
+          <div>
+            <h3>Bangun dApp Pertamamu</h3>
+            <p>Buat decentralized application yang berjalan di atas blockchain dan bisa digunakan siapa saja.</p>
+          </div>
+        </div>
+        <div class="benefit-item" data-aos="zoom-in" data-aos-delay="250" role="listitem">
+          <i class="fa-solid fa-wallet benefit-icon" aria-hidden="true"></i>
+          <div>
+            <h3>Kuasai Wallet &amp; DeFi</h3>
+            <p>Gunakan MetaMask, mengelola aset kripto, dan berinteraksi dengan protokol DeFi dengan percaya diri.</p>
+          </div>
+        </div>
+        <div class="benefit-item" data-aos="zoom-in" data-aos-delay="300" role="listitem">
+          <i class="fa-solid fa-briefcase benefit-icon" aria-hidden="true"></i>
+          <div>
+            <h3>Siap Kerja di Industri Web3</h3>
+            <p>Buka peluang karir sebagai developer blockchain, auditor smart contract, atau founder proyek Web3.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CURRICULUM SECTION ===== -->
+  <section class="section curriculum-section" id="curriculum" aria-labelledby="curriculum-heading">
+    <div class="container">
+      <div class="section-label" data-aos="fade-up">
+        <i class="fa-solid fa-map-signs" aria-hidden="true"></i> Isi Materi
+      </div>
+      <h2 class="section-title" id="curriculum-heading" data-aos="fade-up" data-aos-delay="100">
+        Kurikulum lengkap yang<br /><span class="gradient-text">akan kamu pelajari</span>
+      </h2>
+      <p class="section-sub" data-aos="fade-up" data-aos-delay="200">49 modul terstruktur yang membawamu dari nol hingga bisa membuat project Web3 nyata.</p>
+      <div class="curriculum-grid" role="list">
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">01</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Crypto &amp; Blockchain Basic</h3>
+          <p>6 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">02</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Smart Legal Contracts</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">03</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Blockchain &amp; AI</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">04</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Central Bank Digital Currency</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">05</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>DePIN</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">06</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Fan Token</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">07</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Ethereum Name Service (ENS)</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">08</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Real World Assets</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">09</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Liquid Satking And Liquid Restaking Token</h3>
+          <p>3 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">10</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Decentralised Autonomous Organisation (DAO)</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">11</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Stablecoins</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">12</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>DeFi: Lending And Borrowing</h3>
+          <p>2 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">13</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>DeFi: DEX</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">14</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Cross-Chain Technology</h3>
+          <p>2 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">15</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Blockchain Oracles</h3>
+          <p>2 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">16</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Tokens</h3>
+          <p>3 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">17</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Layer2: Rollups</h3>
+          <p>3 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">18</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Security Issues</h3>
+          <p>4 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">19</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>UTXO Model vs Account Model</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">20</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Types Of Account</h3>
+          <p>2 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">21</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>What Is A Smart Contract</h3>
+          <p>4 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">22</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Bitcoin Anonymity</h3>
+          <p>2 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">23</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Blockchain Trilemma</h3>
+          <p>2 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">24</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Consensus: Proof of ... And Security Premises</h3>
+          <p>4 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">25</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Digital Money And Spending Problem</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">26</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Keys, Wallets, And How They Work</h3>
+          <p>2 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">27</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Smart Contract Development</h3>
+          <p>50 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">28</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Blockchain Interoperability</h3>
+          <p>14 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">29</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Smart Contract Security</h3>
+          <p>10 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">30</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Crypto Currency Security</h3>
+          <p>15 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">31</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Crypto Self Custody</h3>
+          <p>7 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">32</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Crypto Currency Fundamentals</h3>
+          <p>15 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">33</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Monero: Anonymity</h3>
+          <p>9 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">34</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Ethereum: Programmable Money</h3>
+          <p>13 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">35</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Bitcoin: Transaction In Depth</h3>
+          <p>16 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">36</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Crypto Research</h3>
+          <p>9 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">37</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Lightening Network</h3>
+          <p>1 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">38</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Core Blockchain And Consensus Topics</h3>
+          <p>10 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">39</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>DeFi And Financial Applications</h3>
+          <p>5 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">40</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>NFTs And Tokenization (Beyond ERC712)</h3>
+          <p>5 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">41</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Privacy, Security And Risk</h3>
+          <p>5 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">42</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Cross-Chain And Interoperability</h3>
+          <p>5 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">43</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Emerging Concepts And New Tech</h3>
+          <p>5 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">44</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Infrastructure And Data Handling</h3>
+          <p>6 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">45</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>UTXO Model</h3>
+          <p>2 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">46</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Enterprise And Real-World Adoption</h3>
+          <p>5 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">47</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>User-Focused Topics</h3>
+          <p>2 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">48</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Zcash</h3>
+          <p>5 Materi</p>
+        </article>
+        <article class="curriculum-card" data-aos="flip-left" data-aos-delay="100" role="listitem">
+          <div class="curr-header">
+            <span class="curr-num">49</span>
+            <div class="curr-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <h3>Onboarding And Education</h3>
+          <p>6 Materi</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING SECTION ===== -->
+  <section class="section pricing-section" id="pricing" aria-labelledby="pricing-heading">
+    <div class="container">
+      <div class="section-label" data-aos="fade-up">
+        <i class="fa-solid fa-tag" aria-hidden="true"></i> Harga Spesial
+      </div>
+      <h2 class="section-title" id="pricing-heading" data-aos="fade-up" data-aos-delay="100">
+        Investasi sekali, belajar <span class="gradient-text">seumur hidup</span>
+      </h2>
+      <div class="pricing-wrapper">
+        <div class="pricing-card" data-aos="zoom-in-up" data-aos-duration="800" role="region" aria-label="Paket harga modul Web3">
+          <div class="pricing-top">
+            <div class="pricing-badge">Paling Populer</div>
+            <h3>Modul Lengkap Web3</h3>
+            <p class="pricing-desc">Semua yang kamu butuhkan untuk mulai perjalanan Web3 dari nol</p>
+            <div class="pricing-price" aria-label="Harga Rp 99.000">
+              <span class="price-original" aria-label="Harga asli Rp 299.000">Rp299.000</span>
+              <div class="price-current">
+                <span class="price-rp">Rp</span>
+                <span class="price-num">99.000</span>
+              </div>
+              <span class="price-period">Bayar sekali, akses selamanya</span>
+            </div>
+          </div>
+          <ul class="pricing-features" aria-label="Fitur yang termasuk">
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 49 Modul Pembelajaran Lengkap</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Akses Selamanya (Lifetime)</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Free Update Materi Terbaru</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Panduan Step-by-Step</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Akses via Google Drive</li>
+            <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Support via WhatsApp</li>
+          </ul>
+          <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20membeli%20Modul%20Web3%20Patraaw%20ID"
+             class="btn btn-primary btn-full pulse-on-hover"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Ambil Akses Sekarang via WhatsApp">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+            Ambil Akses Sekarang
+          </a>
+          <p class="pricing-guarantee">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            Pembayaran aman &amp; terpercaya
+          </p>
+        </div>
+        <div class="pricing-testimonials" data-aos="fade-left" data-aos-duration="800" aria-label="Testimoni pengguna">
+          <h3>Kata mereka yang sudah belajar:</h3>
+          <blockquote class="testimonial">
+            <p>"Baru seminggu belajar, sudah bisa deploy smart contract pertama saya! Materinya sangat jelas dan tidak membingungkan."</p>
+            <footer>— <cite>Rizky A., Mahasiswa Teknik Informatika</cite></footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"Saya dari background non-teknis, tapi modul ini membuat saya paham blockchain dari dasar. Recommended banget!"</p>
+            <footer>— <cite>Sari M., Fresh Graduate</cite></footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"Harga segini untuk akses selamanya + free update? Ini investasi paling worth it yang pernah saya beli."</p>
+            <footer>— <cite>Daffa P., Freelancer</cite></footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ SECTION ===== -->
+  <section class="section faq-section" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-label" data-aos="fade-up">
+        <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Pertanyaan Umum
+      </div>
+      <h2 class="section-title" id="faq-heading" data-aos="fade-up" data-aos-delay="100">
+        Masih ada pertanyaan? <span class="gradient-text">Kami jawab di sini</span>
+      </h2>
+      <div class="faq-list" role="list">
+        <div class="faq-item" data-aos="fade-right" data-aos-delay="100" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-1">
+            <span>Apakah modul ini cocok untuk pemula yang belum pernah coding?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq-1" hidden>
+            <p>Ya, sangat cocok! Modul ini dirancang khusus untuk pemula. Kamu tidak perlu pengalaman coding sama sekali untuk memulai. Kami mulai dari konsep paling dasar dan membangun pemahaman secara bertahap. Banyak peserta kami dari background non-teknis yang berhasil menyelesaikan semua modul.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-right" data-aos-delay="150" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-2">
+            <span>Apakah saya harus bisa coding untuk mengikuti modul ini?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq-2" hidden>
+            <p>Tidak wajib! Meskipun di modul lanjutan (smart contract) kita akan menulis kode Solidity, semuanya diajarkan dari nol dengan penjelasan yang sangat detail. Jika kamu sudah punya dasar pemrograman, tentu akan lebih mudah tapi tidak memilikinya bukan halangan untuk memulai.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-right" data-aos-delay="200" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-3">
+            <span>Apakah aksesnya benar-benar selamanya?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq-3" hidden>
+            <p>Ya, benar-benar selamanya! Cukup bayar sekali dan kamu mendapatkan akses permanen ke semua materi termasuk semua update di masa mendatang tanpa biaya tambahan. Kami berkomitmen untuk terus memperbarui konten agar selalu relevan dengan perkembangan teknologi Web3.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-right" data-aos-delay="250" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-4">
+            <span>Bagaimana cara saya mengakses modul setelah membeli?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq-4" hidden>
+            <p>Setelah pembayaran dikonfirmasi, kamu akan menerima link akses melalui WhatsApp atau email dalam waktu maksimal 1×24 jam. Modul bisa diakses dari browser mana saja di laptop, tablet, maupun smartphone, tanpa perlu instalasi apapun, via google drive.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-aos="fade-right" data-aos-delay="300" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-5">
+            <span>Berapa lama waktu yang dibutuhkan untuk menyelesaikan semua modul?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq-5" hidden>
+            <p>Rata-rata peserta menyelesaikan semua modul dalam 2–4 minggu dengan belajar 1–2 jam per hari. Tapi karena aksesnya selamanya, tidak ada tekanan waktu, kamu bisa belajar sesuai ritme dan jadwalmu sendiri.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="section final-cta-section" id="cta" aria-labelledby="cta-heading">
+    <div class="cta-bg" aria-hidden="true"></div>
+    <div class="container cta-content">
+      <div class="cta-icon" data-aos="zoom-in" aria-hidden="true"><i class="fa-solid fa-rocket"></i></div>
+      <h2 class="section-title" id="cta-heading" data-aos="fade-up" data-aos-duration="600">
+        Mulai perjalanan kamu<br /><span class="gradient-text">di Web3 sekarang</span>
+      </h2>
+      <p data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">Jangan biarkan teknologi ini berlalu begitu saja. Ribuan developer Web3 sedang dibutuhkan dan kamu bisa menjadi salah satunya.</p>
+      <div class="cta-actions" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+        <a href="https://wa.me/6283804272709?text=Halo%20saya%20ingin%20membeli%20Modul%20Web3%20Patraaw%20ID"
+           class="btn btn-primary btn-xl"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Mulai belajar Web3 sekarang via WhatsApp">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          Mulai Sekarang — Rp99.000
+        </a>
+        <p class="cta-note">
+          <i class="fa-solid fa-lock" aria-hidden="true"></i>
+          Pembayaran aman · Akses langsung · Garansi update gratis
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo" aria-label="Patraaw ID Homepage">
+          <span class="logo-icon"><i class="fa-solid fa-cube" aria-hidden="true"></i></span>
+          <span>Patraaw <span class="accent">ID</span></span>
+        </a>
+        <p>Platform pembelajaran Web3 &amp; Blockchain<br />dalam Bahasa Indonesia.</p>
+      </div>
+      <div class="footer-links">
+        <nav aria-label="Footer navigation">
+          <a href="#problem">Masalah</a>
+          <a href="#solution">Solusi</a>
+          <a href="#curriculum">Kurikulum</a>
+          <a href="#pricing">Harga</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <p class="footer-contact">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <a href="mailto:traa.akademi01@gmail.com">traa.akademi01@gmail.com</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Patraaw ID. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas halaman" hidden>
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
